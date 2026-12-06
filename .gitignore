@@ -1,0 +1,12 @@
+.venv/
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/.gitkeep
+runs/
+reports/*
+!reports/.gitkeep
+*.pt
+*.onnx
+__pycache__/
+*.pyc

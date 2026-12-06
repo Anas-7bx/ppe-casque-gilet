@@ -1,0 +1,15 @@
+# PyTorch est installé AVANT ce fichier (version CPU sur ce PC)
+ultralytics>=8.3
+onnx>=1.16
+onnxruntime>=1.18
+onnxslim
+opencv-python>=4.9
+imageio-ffmpeg
+numpy
+pandas
+matplotlib
+pyyaml
+tqdm
+streamlit>=1.50
+kaggle
+pytest
