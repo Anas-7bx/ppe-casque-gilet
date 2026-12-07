@@ -1,0 +1,2 @@
+modele,imgsz,mAP50,mAP50-95,precision,rappel,taille_Mo,AP50_helmet,AP50_vest,AP50_person
+E5_v8n_css,416,0.7543,0.5112,0.9099,0.6709,6.49,0.6886,0.7575,0.8167

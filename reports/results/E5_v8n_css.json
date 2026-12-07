@@ -1,0 +1,12 @@
+{
+  "modele": "E5_v8n_css",
+  "imgsz": 416,
+  "mAP50": 0.7543,
+  "mAP50-95": 0.5112,
+  "precision": 0.9099,
+  "rappel": 0.6709,
+  "taille_Mo": 6.49,
+  "AP50_helmet": 0.6886,
+  "AP50_vest": 0.7575,
+  "AP50_person": 0.8167
+}
