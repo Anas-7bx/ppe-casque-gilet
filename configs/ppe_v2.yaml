@@ -1,0 +1,9 @@
+# Dataset : Construction Site Safety (casque, gilet, personne) au format YOLO
+path: data/processed/v2
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: helmet
+  1: vest
+  2: person
