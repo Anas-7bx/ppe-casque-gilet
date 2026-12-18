@@ -1,0 +1,29 @@
+# Thème EPI Vision : couleurs des panneaux de chantier (bleu obligation, jaune danger, vert sécurité)
+[theme]
+base = "light"
+primaryColor = "#0F4C9A"
+backgroundColor = "#EDEFF2"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#14202E"
+borderColor = "#D5DAE1"
+showWidgetBorder = true
+baseRadius = "6px"
+buttonRadius = "6px"
+font = "Barlow:https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "Barlow Condensed:https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&display=swap, sans-serif"
+
+[theme.sidebar]
+backgroundColor = "#14202E"
+secondaryBackgroundColor = "#1E2C3D"
+textColor = "#E6EAF0"
+borderColor = "#2E3E52"
+primaryColor = "#F7B500"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+maxUploadSize = 500
+
+[browser]
+gatherUsageStats = false
